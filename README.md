@@ -25,6 +25,13 @@ Example:
 ```python
 ticker = "BTC-USD"
 
+# Stocks
+AAPL → Apple stock
+MSFT → Microsoft stock
+TSLA → Tesla stock
+BTC-USD → Bitcoin (USD)
+ETH-USD → Ethereum (USD)
+
 ## Run Project
 
 Install dependencies:
