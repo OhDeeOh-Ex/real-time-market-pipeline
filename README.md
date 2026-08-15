@@ -18,7 +18,7 @@ results for analysis.
 - NumPy
 - yFinance
 
-## Configuration / Customization
+## Configuration / Customisation
 You can easily change the data source by editing the ticker symbol in `src/stream_data.py`.
 Example:
 
